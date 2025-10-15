@@ -1,0 +1,17 @@
+{
+  "name": "openai-stream-parser",
+  "version": "1.0.0",
+  "description": "A frontend tool to parse OpenAI stream responses",
+  "main": "index.html",
+  "scripts": {
+    "dev": "live-server --port=3000",
+    "start": "live-server --port=3000"
+  },
+  "dependencies": {},
+  "devDependencies": {
+    "live-server": "^1.2.2"
+  },
+  "keywords": ["openai", "stream", "parser", "frontend"],
+  "author": "liaoliang",
+  "license": "MIT"
+}

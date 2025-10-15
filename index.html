@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OpenAI Stream Response Parser</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>OpenAI Stream Response Parser</h1>
+            <p>Parse and merge OpenAI streaming responses into complete responses</p>
+        </header>
+
+        <main>
+            <div class="input-section">
+                <h2>Input Stream Response</h2>
+                <textarea 
+                    id="streamInput" 
+                    placeholder="Paste OpenAI streaming response data here...&#10;&#10;Supported formats:&#10;1. Standard newline-separated format&#10;2. Continuous format without newlines (auto-processed)&#10;&#10;Example:&#10;data: {&quot;id&quot;:&quot;chatcmpl-123&quot;,...}data: {&quot;id&quot;:&quot;chatcmpl-123&quot;,...}data: [DONE]"
+                ></textarea>
+                <div class="button-group">
+                    <button id="parseBtn" class="btn btn-primary">Parse Response</button>
+                    <button id="clearBtn" class="btn btn-secondary">Clear</button>
+                    <button id="exampleBtn" class="btn btn-outline">Load Example</button>
+                </div>
+            </div>
+
+            <div class="output-section">
+                <h2>Parse Result</h2>
+                <div class="output-header">
+                    <h3>Complete Response JSON</h3>
+                    <button id="copyJsonBtn" class="btn btn-small">Copy JSON</button>
+                </div>
+                <pre id="parsedJson" class="output-box"></pre>
+            </div>
+
+            <div class="error-section" id="errorSection" style="display: none;">
+                <h3>Parse Error</h3>
+                <div id="errorMessage" class="error-box"></div>
+            </div>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
